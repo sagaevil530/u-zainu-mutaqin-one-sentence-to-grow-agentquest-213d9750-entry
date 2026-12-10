@@ -8,10 +8,10 @@ the same sentence, with no input, no randomness, and no network access.
 import os
 
 SENTENCE = (
-    "Give AgentQuest a streak badge that mints after seven "
-    "consecutive daily check-ins, with the live streak on the user's "
-    "profile so each check-in shows progress and a missed day restarts "
-    "the count, pulling users back daily to protect it."
+    "Give AgentQuest a badge that mints after seven straight daily "
+    "check-ins, with the live streak on the user's profile so each "
+    "check-in shows progress and one missed day wipes a week's "
+    "progress, pulling them back daily to protect the streak."
 )
 
 OUTPUT_PATH = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
